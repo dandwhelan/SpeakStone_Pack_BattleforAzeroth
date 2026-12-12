@@ -6507,6 +6507,7 @@ SpeakStoneSoundLengths_Pack_BattleforAzeroth = {
     ["54094_description.ogg"] = 24.16,
     ["54096_completion.ogg"] = 3.69,
     ["54096_description.ogg"] = 25.09,
+    ["54096_progress.ogg"] = 0.75,
     ["54097_completion.ogg"] = 6.88,
     ["54097_description.ogg"] = 12.02,
     ["54099_completion.ogg"] = 20.32,
